@@ -1,0 +1,13 @@
+//java program to demonstrate ternary operators
+public class Ternary{
+    public static void main(String[]args)
+    {
+        //variable
+        int februaryDays=29;
+        String result;
+
+        //ternary operator
+        result=(februaryDays==28)?"Not a leap year":"Leap year";
+        System.out.println(result);
+    }
+}
